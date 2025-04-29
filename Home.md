@@ -1,4 +1,6 @@
-Welcome to the codecommerce_crew wiki!
+
+***
+Welcome to the Codecommerce_crew wiki!
 📂 Structure Overview
 index.html
 → This is the main homepage file. It’s the entry point of the website.
@@ -44,13 +46,15 @@ The actual name "CodeCommerce_Crew" suggests it's styled like a tech-oriented or
 🔥 Features
 
 Feature	Status	        Details
-Homepage	    ✔️	Contains intro or branding
-About Us	    ✔️	Basic information about the team/site
-User Login/Signup   ✔️	Form pages (probably dummy, no backend)
-Booking/Payment Flow✔️	Pages exist (functional backend not detected)
-Responsive Design   ❓	Depends on the style.css, but no Bootstrap seen
+Homepage	    ✔️	Contains intro or branding                                                                                                           
+About Us	    ✔️	Basic information about the team/site                                                                                                 
+User Login/Signup   ✔️	Form pages (probably dummy, no backend)                                                                                            
+Booking/Payment Flow✔️	Pages exist (functional backend not detected)                                                                                      
+Responsive Design   ❓	Depends on the style.css, but no Bootstrap seen                                                                                   
 JavaScript Functions❓	Not clearly mentioned — may be minimal
-          ❗ Observations
+***
+
+❗ Observations                                                                                                                                           
 No backend server code (like Node.js, Django, PHP, etc.)
 ➔ It is purely static — only front-end HTML/CSS/JS.
 
