@@ -1,6 +1,6 @@
 
 ***
-Welcome to the Codecommerce_crew wiki!
+Welcome to the Codecommerce_crew wiki!                                                                                                                      
 📂 Structure Overview
 index.html
 → This is the main homepage file. It’s the entry point of the website.
